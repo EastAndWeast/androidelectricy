@@ -1,0 +1,84 @@
+:root {
+  --bg-primary: #0F172A;
+  --bg-card: rgba(255, 255, 255, 0.05);
+  --bg-card-hover: rgba(255, 255, 255, 0.1);
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --accent-color: #38bdf8;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --font-header: 'Outfit', sans-serif;
+  --font-body: 'Work Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-header);
+  margin: 0;
+}
+
+/* Bento Grid Utilities */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding-bottom: 20px;
+}
+
+/* Utility Classes */
+.card-glass {
+  background: var(--bg-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.card-glass:active {
+  background: var(--bg-card-hover);
+  transform: scale(0.98);
+}
+
+.text-accent {
+  color: var(--accent-color);
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.text-xl {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.text-3xl {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+/* Status Bar Area padding for mobile */
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}

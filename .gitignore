@@ -1,0 +1,15 @@
+# General
+.DS_Store
+Thumbs.db
+node_modules/
+.idea/
+.vscode/
+*.log
+
+# Agent
+.agent/
+.gemini/
+
+# Maven/Gradle
+.gradle/
+build/

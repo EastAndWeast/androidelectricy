@@ -1,0 +1,4 @@
+请帮我开发一个安卓手机的软件：这个软件就一个功能，可以读取手机的电池状态和各种硬件状态
+这个程序，需要在安卓手机上安卓，后续需要打包为apk。
+我想要上传到github上进行打包，请你用中文回复我。
+请帮我把这个项目推送到这个github地址：https://github.com/EastAndWeast/androidelectricy
