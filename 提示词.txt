@@ -2,3 +2,6 @@
 这个程序，需要在安卓手机上安卓，后续需要打包为apk。
 我想要上传到github上进行打包，请你用中文回复我。
 请帮我把这个项目推送到这个github地址：https://github.com/EastAndWeast/androidelectricy
+目前github的提示
+请帮我把这个项目推送到这个github地址：https://github.com/EastAndWeast/androidelectricy
+请继续未完成的
